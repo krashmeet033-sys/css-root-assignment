@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    :root {
+      --primary-color: #3498db;      /* Blue */
+      --secondary-color: #2ecc71;    /* Green */
+      --text-color: #333;            /* Dark gray */
+    }
+
+    h1 {
+      color: var(--primary-color);
+    }
+
+    p {
+      color: var(--text-color);
+    }
+
+    button {
+      background-color: var(--secondary-color);
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: var(--primary-color);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Welcome to My Website</h1>
+  <p>This paragraph uses the global text color variable.</p>
+  <button>Click Me</button>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    :root {
+      --card-bg: #f4f4f4;
+      --card-text: #333;
+      --card-padding: 20px;
+      --card-font-size: 18px;
+    }
+
+    .card {
+      background-color: var(--card-bg);
+      color: var(--card-text);
+      padding: var(--card-padding);
+      font-size: var(--card-font-size);
+      width: 250px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      margin: 20px;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h2>Card 1</h2>
+    <p>This is the first card.</p>
+  </div>
+
+  <div class="card">
+    <h2>Card 2</h2>
+    <p>This is the second card.</p>
+  </div>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    /* Light Theme (Default) */
+    :root {
+      --bg-color: white;
+      --text-color: black;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: Arial;
+      transition: 0.3s;
+    }
+
+    /* Dark Theme Override */
+    .dark {
+      --bg-color: #121212;
+      --text-color: white;
+    }
+
+    button {
+      padding: 10px 15px;
+      margin-top: 20px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Theme Example</h1>
+  <p>This theme changes using CSS variables.</p>
+  <button onclick="toggleTheme()">Toggle Theme</button>
+
+  <script>
+    function toggleTheme() {
+      document.body.classList.toggle("dark");
+    }
+  </script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    :root {
+      --section-margin: 30px;
+      --section-padding: 20px;
+      --card-bg: #f2f2f2;
+    }
+
+    body {
+      font-family: Arial;
+    }
+
+    section {
+      margin: var(--section-margin);
+      padding: var(--section-padding);
+      background: #e6e6e6;
+    }
+
+    .card {
+      background-color: var(--card-bg);
+      padding: var(--section-padding);
+      margin-bottom: var(--section-margin);
+      width: 200px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <section>
+    <div class="card">Card inside Section 1</div>
+  </section>
+
+  <section>
+    <div class="card">Card inside Section 2</div>
+  </section>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    :root {
+      --main-font-size: 18px;
+    }
+
+    body {
+      font-family: Arial;
+      font-size: var(--main-font-size);
+    }
+
+    /* Tablet */
+    @media (max-width: 768px) {
+      :root {
+        --main-font-size: 16px;
+      }
+    }
+
+    /* Mobile */
+    @media (max-width: 480px) {
+      :root {
+        --main-font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Responsive Font Example</h1>
+  <p>This text size changes on different screen sizes.</p>
+</body>
+</html>
